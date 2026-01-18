@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Tester</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        section {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 1rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #333;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin: 0.5rem 0;
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #333;
+            color: white;
+        }
+        
+        .skill {
+            margin: 0.5rem 0;
+        }
+        .skill-bar {
+            background-color: #ddd;
+            border-radius: 5px;
+            height: 10px;
+            width: 100%;
+        }
+        .skill-fill {
+            background-color: #007bff;
+            height: 100%;
+            border-radius: 5px;
+        }
+        
+        .testimonial {
+            border-left: 5px solid #007bff;
+            padding-left: 1rem;
+            margin: 1rem 0;
+            font-style: italic;
+        }
+        
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Putu Gustadi Candra Saputra</h1>
+        <p>Programmer | Developer | Passionate about Website Programming and Open-Source Projects</p>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Halo! Saya adalah Putu Gustadi Candra Saputra, seorang pelajar di kampus INSTIKI yang tertarik dengan Programming website. Saya suka membuat proyek open-source dan belajar teknologi baru. Lihat portofolio GitHub saya di bawah.</p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li class="skill">
+                <strong>HTML/CSS:</strong> <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+            </li>
+            <li class="skill">
+                <strong>JavaScript:</strong> <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
+            </li>
+            <li class="skill">
+                <strong>Python:</strong> <div class="skill-bar"><div class="skill-fill" style="width: 75%;"></div></div>
+            </li>
+            <li class="skill">
+                <strong>Git & Version Control:</strong> <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+            </li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <ul>
+            <li><a href="https://github.com/username/repo1" target="_blank">Proyek 1: Deskripsi singkat</a></li>
+            <li><a href="https://github.com/username/repo2" target="_blank">Proyek 2: Deskripsi singkat</a></li>
+            <li><a href="https://github.com/username/repo3" target="_blank">Proyek 3: Deskripsi singkat</a></li>
+        </ul>
+        <p>Lihat semua proyek saya di <a href="https://github.com/username" target="_blank">GitHub</a>.</p>
+    </section>
+
+    <section id="blog">
+        <h2>Latest Blog Posts</h2>
+        <ul>
+            <li><a href="https://yourblog.com/post1" target="_blank">Cara Membuat Website Sederhana dengan HTML</a> - Dipublikasikan pada 1 Januari 2023</li>
+            <li><a href="https://yourblog.com/post2" target="_blank">Belajar JavaScript untuk Pemula</a> - Dipublikasikan pada 15 Februari 2023</li>
+            <li><a href="https://yourblog.com/post3" target="_blank">Tips Open-Source Development</a> - Dipublikasikan pada 10 Maret 2023</li>
+        </ul>
+        <p>Baca lebih banyak di <a href="https://yourblog.com" target="_blank">blog saya</a>.</p>
+    </section>
+
+    <section id="testimonials">
+        <h2>Testimonials</h2>
+        <div class="testimonial">
+            <p>"Putu adalah programmer yang sangat berbakat dan selalu siap membantu. Proyeknya selalu inovatif!" - Teman Sejawat</p>
+        </div>
+        <div class="testimonial">
+            <p>"Saya terkesan dengan dedikasinya dalam belajar teknologi baru. Sangat direkomendasikan!" - Mentor di INSTIKI</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: Ayamkebeletmeletup@gmail.com</p>
+        <p>Github: <a href="https://github.com/Candra4a" target="_blank">Github ni bos</a></p>
+        <button onclick="alert('Download CV functionality can be linked to a PDF file here!')">Download CV</button>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Putu Gustadi Candra Saputra. Dibuat dengan HTML sederhana.</p>
+    </footer>
+</body>
+</html>
